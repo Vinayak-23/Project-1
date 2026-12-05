@@ -1,5 +1,5 @@
 import pandas as pd
-import joblib
+import joblib 
 
 model_young = joblib.load("artifacts\model_young.joblib")
 model_rest = joblib.load("artifacts\model_rest.joblib")
